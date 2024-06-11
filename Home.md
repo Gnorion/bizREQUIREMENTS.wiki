@@ -5,6 +5,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic Deployment of the Decision to the Server Environment]]
 * [[REQ Automatic Export to Various Platforms]]
 * [[REQ Automatic generation of audit trails]]
+* [[REQ Testing]]
 
 
 
