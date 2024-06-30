@@ -8,7 +8,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Testing]]
 * [[REQ BizVR]]
 * [[REQ Automated Analysis of Execution History]]
-* [[REQ Automatic Connection to Different DataSources.docx]]
+* [[REQ Automatic Connection to Different DataSources]]
 * [[REQ Automatic creation of Client Applications  for Rules.docx]]
 * [[REQ Automatic deployment of the decision to the server environment .docx]]
 * [[REQ Automatic Export to Various Platforms.docx]]
