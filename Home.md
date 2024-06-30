@@ -9,10 +9,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ BizVR]]
 * [[REQ Automated Analysis of Execution History]]
 * [[REQ Automatic Connection to Different DataSources]]
-* [[REQ Automatic creation of Client Applications  for Rules.docx]]
-* [[REQ Automatic deployment of the decision to the server environment .docx]]
-* [[REQ Automatic Export to Various Platforms.docx]]
-* [[REQ Automatic Generation of Audit Trails.docx]]
+
 * [[REQ Automatic Generation of Decision tables.docx]]
 * [[REQ Automatic Generation of Documentation.docx]]
 * [[REQ Automatic generation of test cases and regression tests.docx]]
