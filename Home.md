@@ -7,7 +7,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic generation of audit trails]]
 * [[REQ Testing]]
 * [[REQ   BizVR .docx]]
-* [[REQ Automatic analysis of execution history.docx]]
+* [[REQ Automated Analysis of Execution History]]
 * [[REQ Automatic Connection to Different DataSources.docx]]
 * [[REQ Automatic creation of Client Applications  for Rules.docx]]
 * [[REQ Automatic deployment of the decision to the server environment .docx]]
