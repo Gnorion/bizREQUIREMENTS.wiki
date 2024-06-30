@@ -12,7 +12,7 @@ Welcome to the REQUIREMENTS wiki!
 
 * [[REQ Automatic Generation of Decision tables]]
 * [[REQ Automatic Generation of Documentation.docx]]
-* [[REQ Automatic generation of test cases and regression tests.docx]]
+* [[REQ Automatic generation of test cases and regression tests]]
 * [[REQ Automatic Generation of the Data Model.docx]]
 * [[REQ Automatic Import from DMN and other.docx]]
 * [[REQ Automatic monitoring of executing decisions .docx]]
