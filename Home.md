@@ -10,7 +10,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automated Analysis of Execution History]]
 * [[REQ Automatic Connection to Different DataSources]]
 
-* [[REQ Automatic Generation of Decision tables.docx]]
+* [[REQ Automatic Generation of Decision tables]]
 * [[REQ Automatic Generation of Documentation.docx]]
 * [[REQ Automatic generation of test cases and regression tests.docx]]
 * [[REQ Automatic Generation of the Data Model.docx]]
