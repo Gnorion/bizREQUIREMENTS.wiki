@@ -11,17 +11,12 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic Connection to Different DataSources]]
 * [[REQ Automatic Import from DMN and other]]
 * [[REQ Automatic monitoring of executing decisions]]
-
 * [[REQ Automatic Generation of Decision tables]]
-* [[REQ Automatic Generation of Documentation]]
-* [[REQ Automatic Generation of the Data Model]]
-
-
-* [[REQ Automatic reconfiguration for performance.docx]]
 * [[REQ Automatic Rule Discovery]]
+
 * [[REQ BizVR Decision Tables v1 202110191133.pdf]]
 * [[REQ BizVR Decision Tables v1.docx]]
-* [[REQ BizVR Gap Analysis.docx]]
+* [[REQ BizVR Gap Analysis]]
 * [[REQ Control of Rule Execution.docx]]
 * [[REQ Database Access From Within Decision Tables.docx]]
 * [[REQ Decision Analysis.docx]]
@@ -56,7 +51,9 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ   BizVR  (NBWFHMPARISH1's conflicted copy 2021-10-09).docx]]
 
 
-
+* [[REQ Automatic Generation of Documentation]]
+* [[REQ Automatic Generation of the Data Model]]
+* [[REQ Automatic reconfiguration for performance.docx]]
 
 
 
