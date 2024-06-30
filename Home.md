@@ -1,5 +1,6 @@
 Welcome to the REQUIREMENTS wiki!
 
+* [[Rule Development Methodology (17 steps)]]
 * [[REQ Automated Analysis of Execution History]]
 * [REQ Auto creation of Client Applications for Rules](https://github.com/Gnorion/REQUIREMENTS/wiki/REQ--Auto-creation-of-Client-Applications--for-Rules)
 * [[REQ Automatic Deployment of the Decision to the Server Environment]]
@@ -47,7 +48,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQs.txt
 * [[REQuirements Library.jpg
 * [[REQuirements topic list.jpg
-* [[Rule Development Methodology (17 steps)]]
+
 * [[REQ   BizVR  (NBWFHMPARISH1's conflicted copy 2021-10-09).docx]]
 
 
