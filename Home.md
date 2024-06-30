@@ -6,7 +6,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic Export to Various Platforms]]
 * [[REQ Automatic generation of audit trails]]
 * [[REQ Testing]]
-* [[REQ   BizVR .docx]]
+* [[REQ BizVR]]
 * [[REQ Automated Analysis of Execution History]]
 * [[REQ Automatic Connection to Different DataSources.docx]]
 * [[REQ Automatic creation of Client Applications  for Rules.docx]]
