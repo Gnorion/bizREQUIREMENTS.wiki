@@ -1,6 +1,6 @@
-Rule Development Methodology
-Contents
-Rule Development Methodology	
+# Rule Development Methodology
+
+## Rule Development Methodology	
 1.	Identify the decision being made.	
 2.	Identify the factors that affect the decision.	
 3.	List in English the rule statements that make the decision	
