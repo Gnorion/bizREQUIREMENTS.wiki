@@ -13,10 +13,10 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic monitoring of executing decisions]]
 * [[REQ Automatic Generation of Decision tables]]
 * [[REQ Automatic Rule Discovery]]
+* [[REQ BizVR Feature Gap Analysis]]
 
 * [[REQ BizVR Decision Tables v1 202110191133.pdf]]
 * [[REQ BizVR Decision Tables v1.docx]]
-* [[REQ BizVR Feature Gap Analysis]]
 * [[REQ Control of Rule Execution.docx]]
 * [[REQ Database Access From Within Decision Tables.docx]]
 * [[REQ Decision Analysis.docx]]
