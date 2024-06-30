@@ -9,11 +9,14 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ BizVR]]
 * [[REQ Automated Analysis of Execution History]]
 * [[REQ Automatic Connection to Different DataSources]]
+* [[REQ Automatic Import from DMN and other]]
+
+
 * [[REQ Automatic Generation of Decision tables]]
 * [[REQ Automatic Generation of Documentation]]
 * [[REQ Automatic Generation of the Data Model]]
-* [[REQ Automatic Import from DMN and other]]
-* [[REQ Automatic monitoring of executing decisions .docx]]
+
+* [[REQ Automatic monitoring of executing decisions]]
 * [[REQ Automatic reconfiguration for performance.docx]]
 * [[REQ Automatic Rule Discovery.docx]]
 * [[REQ BizVR Decision Tables v1 202110191133.pdf]]
