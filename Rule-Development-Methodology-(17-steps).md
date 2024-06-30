@@ -37,28 +37,28 @@ For example:
 These factors might end up being sub-decisions or might all be in one place but initially we just need to be able to capture a simple list of all the rules that might affect the decision. Often these are already available in a word document.
 3.	List in English the rule statements that make the decision 
 Identify the data elements and their possible values. Maybe identify what are values and what are attributes..
-Property Risk Rules
-P10 Straw construction houses are always high risk because the wolf can easily blow them down
-P9 Stick construction houses 5 or more years old are high risk because the sticks get brittle
-P8 Stick construction houses under 5 years old are medium risk
-P7 Old (>15)  high value (>1000000)  Brick construction houses with high prior losses (>2000) are high risk
-P6 Old (>15) low value Brick construction houses with high prior losses are med risk
-P5 Medium age(>=5)  Brick construction houses with high prior losses are med risk
-P4 New Brick construction houses with high prior losses are low risk
-P3 Old High value Brick construction houses with low prior losses are med risk
-P2 Old low value Brick construction houses with low prior losses are low risk
-P1 Brick construction houses under 15 years old with low prior losses are low risk
-Customer Risk Rules
-C1 Customers with more than one bankruptcy are considered poor
-C2 Customers with one bankruptcy with less than 5 years in business and less than 5 years at the current addres are considered poor risk
-C3 Customers with one bankruptcy with less than 5 years at the current address are considered average
-C4 Customers with one bankruptcy with 5 or more years in business are considered average
-C5 Customers with no bankruptcies are considered excellent
-Coverage Risk Rules
-V1 Medical insurance for wolf attack is high risk; usually its the little pig that gets eaten
-V2 Content insurance for wolf attack is low risk; wolves rarely damage or steal the contents of the property
-V3Content insurance is medium risk for the peril of wind;
-V4 Medical insurance for wind peril is medium
+### Property Risk Rules
+* P10 Straw construction houses are always high risk because the wolf can easily blow them down
+* P9 Stick construction houses 5 or more years old are high risk because the sticks get brittle
+* P8 Stick construction houses under 5 years old are medium risk
+* P7 Old (>15)  high value (>1000000)  Brick construction houses with high prior losses (>2000) are high risk
+* P6 Old (>15) low value Brick construction houses with high prior losses are med risk
+* P5 Medium age(>=5)  Brick construction houses with high prior losses are med risk
+* P4 New Brick construction houses with high prior losses are low risk
+* P3 Old High value Brick construction houses with low prior losses are med risk
+* P2 Old low value Brick construction houses with low prior losses are low risk
+* P1 Brick construction houses under 15 years old with low prior losses are low risk
+### Customer Risk Rules
+* C1 Customers with more than one bankruptcy are considered poor
+* C2 Customers with one bankruptcy with less than 5 years in business and less than 5 years at the current addres are considered poor risk
+* C3 Customers with one bankruptcy with less than 5 years at the current address are considered average
+* C4 Customers with one bankruptcy with 5 or more years in business are considered average
+* C5 Customers with no bankruptcies are considered excellent
+### Coverage Risk Rules
+* V1 Medical insurance for wolf attack is high risk; usually its the little pig that gets eaten
+* V2 Content insurance for wolf attack is low risk; wolves rarely damage or steal the contents of the property
+* V3 Content insurance is medium risk for the peril of wind;
+* V4 Medical insurance for wind peril is medium
 
 4.	Identify the business objects, attributes and data types of these factors.
 The engine should be able to figure out the data types from the rule statements above
@@ -101,17 +101,17 @@ Typically all the rules that set the value of a given attribute will be in the s
 9.	Enter all of the English rule statements that apply to each rule group. 
 Initially these will be plain English statements. Later you may find it helpful to supplement these with actual values that occur during execution. If the source of the rules is actual code then you can also copy that into the rule statements as a reference.
 Eg
-V1 Medical insurance for wolf attack is high risk; usually it’s the little pig that gets eaten
-V2 Content insurance for wolf attack is low risk; wolves rarely damage or steal the contents of the property
-V3 Content insurance is medium risk for the peril of wind; Wind rarely affects the fixtures and fittings
-V4 Medical insurance for wind peril is medium. Rarely get tornadoes.
+* V1 Medical insurance for wolf attack is high risk; usually it’s the little pig that gets eaten
+* V2 Content insurance for wolf attack is low risk; wolves rarely damage or steal the contents of the property
+* V3 Content insurance is medium risk for the peril of wind; Wind rarely affects the fixtures and fittings
+* V4 Medical insurance for wind peril is medium. Rarely get tornadoes.
 
 10.	Enter the natural language for each condition and action in the rule statement 
 You don’t need any special syntax here – the important thing is to capture the intent of the rule regardless of what data or attributes might later be used to implement it.
 Eg
-How many bankruptcies does the customer have?
-How many years has the customer been at their current address?
-How many years has the customer been in business?
+* How many bankruptcies does the customer have?
+* How many years has the customer been at their current address?
+* How many years has the customer been in business?
 11.	Enter an expression that implements each of the natural language statements
 This is where we have to look in the formal data model to find the specific class and attribute that holds the value we want to text BUT the business user should be able to complete the creation and testing of his rules WITHOUT typing them to a specific data model. For example do we know where bankruptcies will come from? Is it in our database? Or will we get it from a REST call to Experian. Maybe we haven’t decided.
 12.	Check the rules for ambiguity
