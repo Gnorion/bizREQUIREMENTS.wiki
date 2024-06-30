@@ -47,7 +47,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQs.txt
 * [[REQuirements Library.jpg
 * [[REQuirements topic list.jpg
-* [[Rule Development Methodology (17 steps).docx]]
+* [[Rule Development Methodology (17 steps)]]
 * [[REQ   BizVR  (NBWFHMPARISH1's conflicted copy 2021-10-09).docx]]
 
 
