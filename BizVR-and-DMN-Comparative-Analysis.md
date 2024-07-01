@@ -2,6 +2,7 @@
 
 The following table compares various Gnorion BVR features and functionalities with DMN standards. 
 Moving forward, this analysis has to be broken down into respective functional/ business areas to provide a required level of granularity.
+
 [Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
 ## General
 
