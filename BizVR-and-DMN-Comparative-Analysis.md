@@ -37,6 +37,7 @@ introduction and description
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
 | FEEL support | yes| yes| |
+| native ADT support| yes| no| more on that here ...|
 | set comprehension support| yes| no| |
 | list comprehension support | yes| no| |
 | functional programming | yes| no| |
