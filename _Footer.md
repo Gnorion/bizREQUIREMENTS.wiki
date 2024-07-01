@@ -1,1 +1,1 @@
-Enterprise Knowledge Systems
+Gnorion Enterprise Knowledge Systems
