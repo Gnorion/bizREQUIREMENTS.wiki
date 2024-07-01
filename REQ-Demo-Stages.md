@@ -1,6 +1,7 @@
 # Demo Stages
 ## STORYBOARD # 1 Existing Aion Customer (Logiki Product) 
 Competiton: Customer apathy - too lazy or cautious to convert
+
 Stage O  ELEVATOR SPEECH : 30 second chat describing our value proposition that we can convert and execute AIon and save them money (in person or phone or email) 
 GOAL: to get them to commit to see a short demo
  
@@ -18,6 +19,7 @@ GOAL To convert their entire production system(s)
 ## STORYBOARD # 2 Non-Aion Customer just interested in Rules (BizVR Product)
 Competition: All the other rules vendors, or coding it in java etc
 This might include Aion customers after we’ve taken them through stages 0..3 in the Aion scenario
+
 Stage O ELEVATOR SPEECH : 30 second chat describing our value proposition – we have a better rules moustrap (in person or phone or email) 
 GOAL: to get them to commit to see a short demo
  
