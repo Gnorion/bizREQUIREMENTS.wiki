@@ -18,7 +18,7 @@ Welcome to the REQUIREMENTS wiki!
 
 * [[REQ BizVR Decision Tables v1 202110191133.pdf]]
 * [[REQ BizVR Decision Tables v1.docx]]
-* [[REQ Control of Rule Execution.docx]]
+* [[REQ Control of Rule Execution]]
 * [[REQ Database Access From Within Decision Tables.docx]]
 * [[REQ Decision Analysis.docx]]
 * [[REQ Decision and Decision Table Contracts.docx]]
