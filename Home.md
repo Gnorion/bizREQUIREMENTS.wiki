@@ -43,7 +43,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Standard Design Pattern Templates.docx]]
 * [[REQ Synchronous Decision Table Cell.docx]]
 * [[REQ Validation.docx]]
-* [[REQ Visual Decision Execution.docx]]
+* [[REQ Visual Decision Execution]]
 * [[REQ Web Based Rule Editor.doc
 * [[REQs.txt
 * [[REQuirements Library.jpg
