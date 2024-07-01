@@ -37,7 +37,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Reverse Engineering Apps (Aion or Corticon) to Generate DMN or Other Artifacts]]
 * [[REQ Rule Authoring]]
 * [[REQ Rule Explanation Feature.docx]]
-* [[REQ Rule Repository.docx]]
+* [[REQ Rule Repository]]
 * [[REQ Rule Versioning.docx]]
 * [[REQ Scheduled Batch Execution of Decisions.docx]]
 * [[REQ Standard Design Pattern Templates.docx]]
