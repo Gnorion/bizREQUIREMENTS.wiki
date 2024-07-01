@@ -32,7 +32,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Functional Approach to DTs]]
 * [[REQ Global Decision Table.docx]]
 * [[REQ Impact Analysis (Jan).ppt
-* [[REQ Impact Analysis for Decision Modeling.docx]]
+* [[REQ Impact Analysis for Decision Modeling]]
 * [[REQ Operations on Collections.docx]]
 * [[REQ Reverse Engineering Apps (Aion or Corticon) to Generate DMN or Other Artifacts.docx]]
 * [[REQ Rule Authoring.docx]]
