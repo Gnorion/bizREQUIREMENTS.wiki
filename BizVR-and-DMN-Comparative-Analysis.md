@@ -26,6 +26,7 @@ introduction and description
 | forward chaining | yes| yes| |
 | backward chaining | yes| no| |
 | pattern matching| yes| no| |
+| performance| superior | low | BVR uses a sophisticated inference engine to execute rules in Fc/BC/PM natively and compiles the resulting code to c language. |
 
 
 ## Instruction Set
