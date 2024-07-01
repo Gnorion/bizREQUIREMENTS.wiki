@@ -1,5 +1,5 @@
 Welcome to the REQUIREMENTS wiki!
-
+* [[BizVR and DMN Comparative Analysis]]
 * [[Rule Development Methodology (17 steps)]]
 * [[REQ Automated Analysis of Execution History]]
 * [REQ Auto creation of Client Applications for Rules](https://github.com/Gnorion/REQUIREMENTS/wiki/REQ--Auto-creation-of-Client-Applications--for-Rules)
