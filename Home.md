@@ -44,14 +44,9 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Synchronous Decision Table Cell.docx]]
 * [[REQ Validation.docx]]
 * [[REQ Visual Decision Execution]]
-* [[REQ Web Based Rule Editor.doc
 * [[REQs.txt
-* [[REQuirements Library.jpg
-* [[REQuirements topic list.jpg
-
-* [[REQ   BizVR  (NBWFHMPARISH1's conflicted copy 2021-10-09).docx]]
-
-
+* [[REQuirements Library.jpg]]
+* [[REQuirements topic list.jpg]]
 * [[REQ Automatic Generation of Documentation]]
 * [[REQ Automatic Generation of the Data Model]]
 * [[REQ Automatic reconfiguration for performance.docx]]
