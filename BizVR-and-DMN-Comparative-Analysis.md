@@ -45,6 +45,13 @@ introduction and description
 | native REST API support | yes| no| DMN does not provide any native support for the execution of REST API call from with a Decision Table |
 
 
+## Business Decision Editor
+
+introduction and description
+
+| feature/capacity/functionality   | BVR  | DMN | notes |
+| -------- | ------- | ---| --|
+
 ## Programming Paradigm 
 
 Gnorion BR Decision have bee designed to provide a native programming apparatus for Application development in cloud based environments. While tradition Decision development has been focused on Decision modelling, Gnorion has developed a foundation to use the very same approach to develop business applications. The idea is to use Inference Engine to provide a foundation for application execution as opposed  to traditional imperative programming that is base on sequential instruction processing.
