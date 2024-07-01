@@ -24,4 +24,7 @@ introduction and description
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
 
+| forward chaining | yes| yes| |
+| backward chaining | yes| no| |
+
 
