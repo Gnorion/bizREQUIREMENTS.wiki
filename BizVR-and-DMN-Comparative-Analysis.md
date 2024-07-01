@@ -58,3 +58,21 @@ introduction and description
 
 Gnorion BR Decision have bee designed to provide a native programming apparatus for Application development in cloud based environments. While tradition Decision development has been focused on Decision modelling, Gnorion has developed a foundation to use the very same approach to develop business applications. The idea is to use Inference Engine to provide a foundation for application execution as opposed  to traditional imperative programming that is base on sequential instruction processing.
 
+import React from 'react';
+
+const MyComponent = () => {
+return <h1>This is a React component</h1>;
+};
+
+// This is an MDX file
+const MyMDX = () => {
+return (
+<>
+<h1>This is a heading</h1>
+<MyComponent />
+</>
+);
+};
+
+export default MyMDX;
+
