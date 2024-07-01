@@ -1,6 +1,7 @@
 # BizVR and DMN Comparative Analysis
 
 The following table compares various Gnorion BVR features and functionalities with DMN standards. 
+Moving forward, this analysis has to be broken down into broken down into respective functional/ business areas to provide a fine level of granularity.
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
