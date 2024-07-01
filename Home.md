@@ -28,7 +28,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Decision Table Standard Examples.docx]]
 * [[REQ Decision Verification]]
 * [[REQ Decision Views]]
-* [[REQ Demo Stages.docx]]
+* [[REQ Demo Stages]]
 * [[REQ Functional Approach to DTs.docx]]
 * [[REQ Global Decision Table.docx]]
 * [[REQ Impact Analysis (Jan).ppt
