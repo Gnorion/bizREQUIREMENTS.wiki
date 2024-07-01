@@ -28,3 +28,17 @@ introduction and description
 | pattern matching| yes| no| |
 
 
+## Instruction Set
+
+introduction and description
+
+| feature/capacity/functionality   | BVR  | DMN | notes |
+| -------- | ------- | ---| --|
+| FEEL support | yes| yes| |
+| set comprehension support| yes| no| |
+| list comprehension support | yes| no| |
+| functional programming | yes| no| |
+| categorical programming| yes| no|  in the future |
+| native REST API support | yes| no| DMN does not provide any native foundation to execute REST API call from with a Decision Table |
+
+
