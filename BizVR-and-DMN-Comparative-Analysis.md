@@ -7,8 +7,9 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
-|   Decision Validation and Verification| <b>yes</b> | no | native VV Engine that validates the Decision at any stage of the development  for more information refer <here>|
+|   Decision Validation and Verification| <b>yes</b> | no | native VV Engine that validates the Decision at any stage of the development.  more here [Rule Validation](https://github.com/Gnorion/BizVR/wiki/Rule-Validation)
 | ability to incorporate and execute external Decisions | <b>yes</b> | no | BVR decision can be defined externally and incorporated into BVR Decision just like Decision Table|
+| use of tables to model many concepts | <b>yes</b> | no | BVR tables can model ontologies, constraints, see [Different Types of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)|
 
 ## Design/Model
 
@@ -36,12 +37,12 @@ introduction and description
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
-| FEEL support | yes| yes| |
+| FEEL support | yes| yes|[BizVR to DMN expression mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-FEEL-Expression-Mapping) |
 | native ADT support| yes| no| more on that here ...|
-| set comprehension support| yes| no| |
-| list comprehension support | yes| no| |
-| functional programming | yes| no| |
-| categorical programming| yes| no|  in the future |
+| set comprehension support| yes| no|[Collections](https://github.com/Gnorion/BizVR/wiki/Processing-Collections-With-Decision-Tables) |
+| list comprehension support | yes| no| lists are ordered collections [Lists](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Collection-Mapping)|
+| functional programming | yes| no| [Decision Tables as Functions](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Functions)|
+| categorical programming| yes| no|  in the future [Categories](https://github.com/Gnorion/BizVR/wiki/Categories)|
 | native REST API support | yes| no| DMN does not provide any native support for the execution of REST API call from with a Decision Table |
 
 
