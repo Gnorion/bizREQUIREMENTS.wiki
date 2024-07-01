@@ -22,7 +22,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Database Access From Within Decision Tables]]
 * [[REQ Decision Analysis.docx]]
 * [[REQ Decision and Decision Table Contracts]]
-* [[REQ Decision Hierarchy Diagram & Impact Analysis .docx]]
+* [[REQ Decision Hierarchy Diagram & Impact Analysis]]
 * [[REQ Decision Table Cell Behavior.docx]]
 * [[REQ Decision Table Layout and Function for BizVR.docx]]
 * [[REQ Decision Table Standard Examples.docx]]
