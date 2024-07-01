@@ -27,7 +27,7 @@ introduction and description
 | backward chaining | yes| no| |
 | pattern matching| yes| no| |
 | performance| superior | low | BVR uses a sophisticated inference engine to execute rules in FC/BC/PM natively and compiles the resulting code to c language which is subsequently executed. This results in superior performance which cannot be matched by Java based inference engines especially when the rules are executed using BC inferencing strategy  |
-| ability to execute rules in parallel| yes| no|  for complex Decision (especially the ones that incorporate external Decisions)  BVR/VV  is able to decompose a Decision into parallel units and execute them in parallel using various affinity strategies |
+| ability to execute rules in parallel| yes| no|  for complex Decisions (especially the ones that incorporate external Decisions)  BVR/VV  is able to decompose a Decision into parallel units and execute them in parallel using various affinity strategies |
 
 
 ## Instruction Set
