@@ -1,7 +1,7 @@
-# BizVR ER Diagram
+## BizVR ER Diagram
 ![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/6577be43-7708-4482-9b49-9c1ec9e9b06d)
 
-## Mermaid Code
+## Mermaid ER Code
 ```
 erDiagram
     user ||--o{ WORKSPACE  : "user has one or more CATALOG entry where ownerid=user.logonid"
@@ -14,18 +14,14 @@ erDiagram
 ```
 
 ## Mermaid UML Diagram
+Note: Date fields omitted
 ![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/e34157e4-6e6e-459a-b27c-ca60c00f2f71)
 
-
-![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/8889c7ba-73d7-4308-a91e-75908a823ffe)
+## Mermaid UML Code
 ```
 classDiagram 
     class CATALOG {
-        fldCreatedAct 
-        fldCreatedDate
         fldDescription 
-        fldModifiedAct 
-        fldModifiedDate 
         fldName 
         fldOwner 
         fldPartition 
@@ -36,11 +32,7 @@ classDiagram
 
     class ASSET {
         fldContent fldContent
-        fldCreatedAct 
-        fldCreatedDate 
         fldDesc 
-        fldModifiedAct 
-        fldModifiedDate 
         fldName 
         fldOwner 
         fldTitle 
@@ -80,4 +72,4 @@ classDiagram
     ASSET --> fldContent
     fldContent --> meta
     fldContent --> rule
-```   
+   ```
