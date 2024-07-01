@@ -2,7 +2,7 @@
 
 The following table compares various Gnorion BVR features and functionalities with DMN standards. 
 Moving forward, this analysis has to be broken down into respective functional/ business areas to provide a required level of granularity.
-
+[Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
 ## General
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
@@ -28,7 +28,7 @@ introduction and description
 | backward chaining | yes| no| |
 | pattern matching| yes| no| |
 | performance| superior | low | BVR uses a sophisticated inference engine to execute rules in FC/BC/PM natively and compiles the resulting code to c language which is subsequently executed. This results in superior performance which cannot be matched by Java based inference engines especially when the rules are executed using BC inferencing strategy  |
-| ability to execute rules in parallel| yes| no|  for complex Decisions (especially the ones that incorporate external Decisions)  BVR/VV  is able to decompose a Decision into parallel units and execute them in parallel using various affinity strategies |
+| ability to execute rules in parallel| yes| no|  for complex Decisions (especially the ones that incorporate external Decisions)  BVR/VV  is able to decompose a Decision into parallel units and execute them in parallel using various affinity strategies [Parallel Execution](https://github.com/Gnorion/BizVR/wiki/Defining-Parallel-Execution-Using-Decision-Tables) |
 
 
 ## Instruction Set
@@ -43,7 +43,7 @@ introduction and description
 | list comprehension support | yes| no| lists are ordered collections [Lists](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Collection-Mapping)|
 | functional programming | yes| no| [Decision Tables as Functions](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Functions)|
 | categorical programming| yes| no|  in the future [Categories](https://github.com/Gnorion/BizVR/wiki/Categories)|
-| native REST API support | yes| no| DMN does not provide any native support for the execution of REST API call from with a Decision Table |
+| native REST API support | yes| no| DMN does not provide any native support for the execution of REST API call from with a Decision Table. [APIs](https://github.com/Gnorion/BizVR/wiki/Defining-API-Calls-Using-Decision-Tables) |
 
 
 ## Business Decision Editor
