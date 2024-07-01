@@ -26,7 +26,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Decision Table Cell Behavior.docx]]
 * [[REQ Decision Table Layout and Function for BizVR.docx]]
 * [[REQ Decision Table Standard Examples.docx]]
-* [[REQ Decision Verification.docx]]
+* [[REQ Decision Verification]]
 * [[REQ Decision Views.docx]]
 * [[REQ Demo Stages.docx]]
 * [[REQ Functional Approach to DTs.docx]]
