@@ -54,7 +54,7 @@ But if we create test data with a driver with two vehicles one a sports car the 
 This is because the contradiction is caused by two different vehicles passing through the same decision table at different times. For example if the sports car is processed last then the risk will be high but if the after the sports car is processed first then the risk will be low.
 Again the problem lies with the way the user has modeled the rules - but Studio ought to alert the user to this potential problem.
 
-##5. Ambiguity Across Rulesets Decision Tables)
+## 5. Ambiguity Across Rulesets Decision Tables)
 
-##6. Ambiguity Across Decisions)
+## 6. Ambiguity Across Decisions)
 
