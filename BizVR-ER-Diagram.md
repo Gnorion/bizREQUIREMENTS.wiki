@@ -18,7 +18,7 @@ erDiagram
 
 
 ![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/8889c7ba-73d7-4308-a91e-75908a823ffe)
-
+```
 classDiagram 
     class CATALOG {
         fldCreatedAct 
@@ -80,4 +80,4 @@ classDiagram
     ASSET --> fldContent
     fldContent --> meta
     fldContent --> rule
-   
+```   
