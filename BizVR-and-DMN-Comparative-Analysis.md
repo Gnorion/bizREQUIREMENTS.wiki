@@ -10,8 +10,18 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 |   Decision Validation and Verification| <b>yes</b> | no | native VV Engine that validates the Decision at any stage of the development  for more information refer <here>|
 | ability to incorporate and execute external Decisions | <b>yes</b> | no | BVR decision can be defined externally and incorporated into BVR Decision just like Decision Table|
 
-## Design
+## Design/Model
+
+introduction and description
+
+| feature/capacity/functionality   | BVR  | DMN | notes |
+| -------- | ------- | ---| --|
 
 ## Execution
+
+introduction and description
+
+| feature/capacity/functionality   | BVR  | DMN | notes |
+| -------- | ------- | ---| --|
 
 
