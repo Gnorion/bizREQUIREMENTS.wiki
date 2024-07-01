@@ -34,7 +34,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Impact Analysis (Jan).ppt
 * [[REQ Impact Analysis for Decision Modeling]]
 * [[REQ Operations on Collections]]
-* [[REQ Reverse Engineering Apps (Aion or Corticon) to Generate DMN or Other Artifacts.docx]]
+* [[REQ Reverse Engineering Apps (Aion or Corticon) to Generate DMN or Other Artifacts]]
 * [[REQ Rule Authoring.docx]]
 * [[REQ Rule Explanation Feature.docx]]
 * [[REQ Rule Repository.docx]]
