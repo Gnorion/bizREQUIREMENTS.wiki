@@ -6,6 +6,8 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 [Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
 
 [[Whats Wrong With DMN]]
+
+[Why is BizVR Different?](https://github.com/Gnorion/BizVR/wiki/Why-Is-BizVR-Different)
 ## General
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
