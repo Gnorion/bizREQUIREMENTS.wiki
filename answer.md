@@ -20,3 +20,5 @@ In fact it doesn't come from anywhere. So the decision can never work.
 The problem here is that when you draw the DRD you are showing what you think will happen - not what is actually happening.
 
 There really in no need to draw the DRD - if you have the tables then the DRD can be drawn automatically (and correctly)
+
+.....will add more that shows how BizVR does it correctly (once I can import DMN into BizVR)
