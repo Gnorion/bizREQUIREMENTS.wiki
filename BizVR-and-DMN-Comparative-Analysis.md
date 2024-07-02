@@ -18,6 +18,10 @@ introduction and description
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
+Decision requirements diagram|automatic|manual|BizVR DRDs will always be in sync with the tables, DMN DRD may not
+Decision Tables|Universal modeling|Only for rules|
+Validation|built into the modeling  environment|No validation of the model|[Rule Validation](https://github.com/Gnorion/BizVR/wiki/Rule-Validation)
+Ontology modeling and validation|yes|no|[Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
 
 ## Execution
 
