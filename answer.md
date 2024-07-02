@@ -28,7 +28,8 @@ Here's what BizVR would draw given the DMN above
 
 ![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/82e9a62d-17ea-4abd-a926-f477cb2d9c6e)
 
-You an immediately see that one of the tables is not connected to the others.
+You can immediately see that one of the tables is not connected to the others.
+
 You can get more detail by running the validator which will tell you 
 ```
 Attribute coverage risk category is set in a rule but is never used by other rules nor declared as a decision output
