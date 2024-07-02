@@ -32,6 +32,7 @@ You can immediately see that one of the tables is not connected to the others.
 
 This problem will also be identified by the validator: 
 ```
-Attribute coverage risk category is set in a rule but is never used by other rules nor declared as a decision output
+Attribute coverage risk category is set in a rule 
+but is never used by other rules nor declared as a decision output
 ```
 
