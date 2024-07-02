@@ -21,4 +21,16 @@ The problem here is that when you draw the DRD you are showing what you think wi
 
 There really in no need to draw the DRD - if you have the tables then the DRD can be drawn automatically (and correctly)
 
-.....will add more that shows how BizVR does it correctly (once I can import DMN into BizVR)
+## How Does BizVR Handle this?
+In BizVR you do not draw the DRD - in fact you cannot draw it. It is created automatically based on the content of your tables. This means it will correctly display the dependencies between the tables if there are any.
+
+Here's what BizVR would draw given the DMN above
+
+![image](https://github.com/Gnorion/REQUIREMENTS/assets/116698180/82e9a62d-17ea-4abd-a926-f477cb2d9c6e)
+
+You an immediately see that one of the tables is not connected to the others.
+You can get more detail by running the validator which will tell you 
+```
+Attribute coverage risk category is set in a rule but is never used by other rules nor declared as a decision output
+```
+
