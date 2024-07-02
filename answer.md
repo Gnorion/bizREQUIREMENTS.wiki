@@ -30,7 +30,7 @@ Here's what BizVR would draw given the DMN above
 
 You can immediately see that one of the tables is not connected to the others.
 
-You can get more detail by running the validator which will tell you 
+This problem will also be identified by the validator: 
 ```
 Attribute coverage risk category is set in a rule but is never used by other rules nor declared as a decision output
 ```
