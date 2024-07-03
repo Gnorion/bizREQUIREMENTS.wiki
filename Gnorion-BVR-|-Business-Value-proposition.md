@@ -88,3 +88,17 @@ build the case along these two lines
 - provide supporting business cases 
 - 
 
+
+
+BVR as a decision modeling and automation tool 
+
+BVR as a programming paradigm 
+
+- reason about the assets 
+- performance (VV Engine being a prime example) 
+
+### VV Engine should be used to demonstrate the superiority of BVR in these two key critical areas (abstract modeling and performance)
+
+
+
+
