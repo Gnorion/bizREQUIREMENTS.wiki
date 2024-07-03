@@ -78,3 +78,11 @@ Let’s say you have an ML model as part of your software application. The predi
 By speeding up inference, you can reduce the overall application latency and deliver an app experience that can be described as “smooth”, “snappy”, and “delightful to use”. And you can speed up inference by offloading ML model prediction computation to an AI accelerator.
 
 With great market needs comes great many product alternatives, so naturally there is more than one way to accelerate your ML models in the cloud.
+
+Therefore , it is BVR vs 
+
+- imperative languages (java) 
+- DMN based (and like) tools 
+
+build the case along these two lines 
+
