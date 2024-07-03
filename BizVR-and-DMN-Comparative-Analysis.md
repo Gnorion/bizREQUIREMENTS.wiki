@@ -1,4 +1,3 @@
-# BizVR and DMN Comparative Analysis
 BVR has been designed with different objectives, mainly 
 - provide much richer instruction set
 - model at the higher abstraction level
