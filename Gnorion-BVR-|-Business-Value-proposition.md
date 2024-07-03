@@ -7,7 +7,7 @@ purely business perspective; why would anybody would want to use BVR
 - speed of business
 
 
-##Background 
+## Background 
 
 Decision engineering and automation are two interconnected concepts that are crucial in the field of artificial intelligence and business process management.
 
