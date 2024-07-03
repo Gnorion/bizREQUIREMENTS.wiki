@@ -69,3 +69,11 @@ SO, BVR plays a role of an AI accelerator in the field of Modern vs Traditional 
 The analysis should expose BVR AI like capabilities and  prove the superiority of BVR aproach in the overall EKS paradigm. 
 Pretty tough task but this approach would probably do the job.
 
+
+
+Do I need an AI accelerator for machine learning (ML) inference?
+Let’s say you have an ML model as part of your software application. The prediction step (or inference) is often the most time consuming part of your application that directly affects user experience. A model that takes several hundreds of milliseconds to generate text translations or apply filters to images or generate product recommendations, can drive users away from your “sluggish”, “slow”, “frustrating to use” app.
+
+By speeding up inference, you can reduce the overall application latency and deliver an app experience that can be described as “smooth”, “snappy”, and “delightful to use”. And you can speed up inference by offloading ML model prediction computation to an AI accelerator.
+
+With great market needs comes great many product alternatives, so naturally there is more than one way to accelerate your ML models in the cloud.
