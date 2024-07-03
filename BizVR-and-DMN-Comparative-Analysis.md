@@ -33,9 +33,9 @@ introduction and description
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
 | -------- | ------- | ---| --|
-| forward chaining | yes| yes| |
+| forward chaining | yes| yes| [Inferencing](https://github.com/Gnorion/BizVR/wiki/Inferencing-with-Decision-Tables)|
 | backward chaining | yes| no| |
-| pattern matching| yes| no| |
+| pattern matching| yes| no| [Pattern Matching](https://github.com/Gnorion/BizVR/wiki/Defining-Pattern-Matching-Logic-as-Decision-Tables)|
 | performance| superior | low | BVR uses a sophisticated inference engine to execute rules in FC/BC/PM natively and compiles the resulting code to c language which is subsequently executed. This results in superior performance which cannot be matched by Java based inference engines especially when the rules are executed using BC inferencing strategy  |
 | ability to execute rules in parallel| yes| no|  for complex Decisions (especially the ones that incorporate external Decisions)  BVR/VV  is able to decompose a Decision into parallel units and execute them in parallel using various affinity strategies [Parallel Execution](https://github.com/Gnorion/BizVR/wiki/Defining-Parallel-Execution-Using-Decision-Tables) |
 
