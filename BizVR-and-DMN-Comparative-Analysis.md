@@ -1,4 +1,9 @@
 # BizVR and DMN Comparative Analysis
+BVR has been designed with different objectives, mainly 
+- provide much richer instruction set
+- model at the higher abstraction level
+- incorporate an intelligence to reason about BVR assets (decisions, table, sub-decisions, Ontologies and so on)
+- alleviate the limits of Decision orientation and target much larger audience most notably programmers thus providing a powerful means for application development
 
 The following table compares various Gnorion BVR features and functionalities with DMN standards. 
 Moving forward, this analysis has to be broken down into respective functional/ business areas to provide a required level of granularity.
@@ -14,7 +19,10 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 | -------- | ------- | ---| --|
 |   Decision Validation and Verification| <b>yes</b> | no | native VV Engine that validates the Decision at any stage of the development.  more here [Rule Validation](https://github.com/Gnorion/BizVR/wiki/Rule-Validation)
 | ability to incorporate and execute external Decisions | <b>yes</b> | no | BVR decision can be defined externally and incorporated into BVR Decision just like Decision Table|
-| use of tables to model many concepts | <b>yes</b> | no | BVR tables can model ontologies, constraints, see [Different Types of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)|
+| use of tables to model many concepts | <b>yes</b> | no | BVR tables can model 
+[ontologies](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables), 
+[constraints](https://github.com/Gnorion/BizVR/wiki/Defining-Constraints-in-Decision-Tables), 
+see [Different Types of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)|
 
 ## Design/Model
 
