@@ -8,11 +8,10 @@ BVR has been designed with different objectives, mainly
 The following table compares various Gnorion BVR features and functionalities with DMN standards. 
 Moving forward, this analysis has to be broken down into respective functional/ business areas to provide a required level of granularity.
 
-[Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
-
-[[Whats Wrong With DMN]]
-
-[Why is BizVR Different?](https://github.com/Gnorion/BizVR/wiki/Why-Is-BizVR-Different)
+* [Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
+* [[Whats Wrong With DMN]]
+* [Why is BizVR Different?](https://github.com/Gnorion/BizVR/wiki/Why-Is-BizVR-Different)
+* [BizVR Methodology](https://github.com/Gnorion/BizVR/wiki/Methodology-for-Modeling-Decisions)
 ## General
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
