@@ -11,9 +11,11 @@ purely business perspective; why would anybody would want to use BVR
 
 Decision engineering and automation are two interconnected concepts that are crucial in the field of artificial intelligence and business process management.
 
-Decision Engineering is a discipline that focuses on the methodologies and frameworks used to make informed and effective decisions(https://hbr.org/2021/11/managing-ai-decision-making-tools)[1](https://hbr.org/2021/11/managing-ai-decision-making-tools). [It involves the use of data, analytics, and logic to understand and influence the decision-making processes within an organization](https://hbr.org/2021/11/managing-ai-decision-making-tools)[1](https://hbr.org/2021/11/managing-ai-decision-making-tools).
+Decision Engineering is a discipline that focuses on the methodologies and frameworks used to make informed and effective decisions(https://hbr.org/2021/11/managing-ai-decision-making-tools)[1](https://hbr.org/2021/11/managing-ai-decision-making-tools). [It involves the use of data, analytics, and logic to understand and influence the decision-making processes within an organization
 
-[Decision Automation, on the other hand, is the process of using technology to automate these decision-making processes](https://www.itpro.com/technology/artificial-intelligence/what-is-decision-automation)[2](https://www.itpro.com/technology/artificial-intelligence/what-is-decision-automation). [It involves the use of artificial intelligence, data analysis, and business rules to assist organizations in automating the decision-making process](https://quixy.com/blog/what-is-decision-automation/)[3](https://quixy.com/blog/what-is-decision-automation/). [This not only increases productivity but also reduces risk and error](https://quixy.com/blog/what-is-decision-automation/)[3](https://quixy.com/blog/what-is-decision-automation/).
+(https://hbr.org/2021/11/managing-ai-decision-making-tools)[1](https://hbr.org/2021/11/managing-ai-decision-making-tools).
+
+Decision Automation, on the other hand, is the process of using technology to automate these decision-making processes(https://www.itpro.com/technology/artificial-intelligence/what-is-decision-automation)[2](https://www.itpro.com/technology/artificial-intelligence/what-is-decision-automation). [It involves the use of artificial intelligence, data analysis, and business rules to assist organizations in automating the decision-making process](https://quixy.com/blog/what-is-decision-automation/)[3](https://quixy.com/blog/what-is-decision-automation/). [This not only increases productivity but also reduces risk and error](https://quixy.com/blog/what-is-decision-automation/)[3](https://quixy.com/blog/what-is-decision-automation/).
 
 Here’s how it works:
 
