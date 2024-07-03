@@ -102,3 +102,8 @@ BVR as a programming paradigm
 
 
 
+
+contrary to the mainstream, ultimately, AI is not about the hardware it is about the software . 
+BVR should be positioned to become a player in this field.
+
+
