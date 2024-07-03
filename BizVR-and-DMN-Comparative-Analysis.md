@@ -19,7 +19,7 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 | -------- | ------- | ---| --|
 |   Decision Validation and Verification| <b>yes</b> | no | native VV Engine that validates the Decision at any stage of the development.  more here [Rule Validation](https://github.com/Gnorion/BizVR/wiki/Rule-Validation)
 | ability to incorporate and execute external Decisions | <b>yes</b> | no | BVR decision can be defined externally and incorporated into BVR Decision just like Decision Table|
-| use of tables to model many concepts | <b>yes</b> | no | BVR tables can model [ontologies](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables), [constraints](https://github.com/Gnorion/BizVR/wiki/Defining-Constraints-in-Decision-Tables), and [other kinds of Decision Table](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)|
+| use of tables to model many concepts | <b>yes</b> | no | BVR tables can model [ontologies](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables), [constraints](https://github.com/Gnorion/BizVR/wiki/Defining-Constraints-in-Decision-Tables), and [other kinds of object](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)|
 
 ## Design/Model
 
