@@ -55,3 +55,17 @@ If there is a downside to software accelerators, it is that such an approach has
 
 
 By way of a specific example, it’s often the case that in the process of building analytical and reporting solutions, insurers tend to spend a lot of money and effort in acquiring and implementing an ETL tool that ends up being underutilized – often just for data ingestion and metadata. In a similar vein, most core systems modernization efforts in insurance, financial, heath care include purchasing full-function products that they use to just do specific tasks like master data management, auditing, and data quality. In any of these scenarios it would have been worthwhile to evaluate the pros and cons of creating in-house accelerators to provide these functions.
+
+
+## AI Accelerator
+
+
+https://towardsdatascience.com/a-complete-guide-to-ai-accelerators-for-deep-learning-inference-gpus-aws-inferentia-and-amazon-7a5d6804ef1c
+
+An AI accelerator is a dedicated processor designed to accelerate machine learning computations. Machine learning, and particularly its subset, deep learning is primarily composed of a large number of linear algebra computations, (i.e. matrix-matrix, matrix-vector operations) and these operations can be easily parallelized. AI accelerators are specialized hardware designed to accelerate these basic machine learning computations and improve performance, reduce latency and reduce cost of deploying machine learning based applications.
+
+SO, BVR plays a role of an AI accelerator in the field of Modern vs Traditional Decision development and overall Knowledge Engineering business area. 
+
+The analysis should expose BVR AI like capabilities and  prove the superiority of BVR aproach in the overall EKS paradigm. 
+Pretty tough task but this approach would probably do the job.
+
