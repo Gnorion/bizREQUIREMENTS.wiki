@@ -57,7 +57,7 @@ If there is a downside to software accelerators, it is that such an approach has
 By way of a specific example, it’s often the case that in the process of building analytical and reporting solutions, insurers tend to spend a lot of money and effort in acquiring and implementing an ETL tool that ends up being underutilized – often just for data ingestion and metadata. In a similar vein, most core systems modernization efforts in insurance, financial, heath care include purchasing full-function products that they use to just do specific tasks like master data management, auditing, and data quality. In any of these scenarios it would have been worthwhile to evaluate the pros and cons of creating in-house accelerators to provide these functions.
 
 
-## AI Accelerator
+## AI Accelerator (this is an excellent article ; use it to build the case)
 
 
 https://towardsdatascience.com/a-complete-guide-to-ai-accelerators-for-deep-learning-inference-gpus-aws-inferentia-and-amazon-7a5d6804ef1c
