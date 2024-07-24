@@ -25,11 +25,11 @@
 * Eg Can Joe access rule XXX. Give me a list of all the rules that Joe can access; 
 
 ## As a PM I'd like to know things like
-How many decisions still have unresolved issues (in each category of severity)
-List developers by number of errors
-List decision by number of missing rules
-Which decisions have not been tested yet
-What decisions are deployed
-How often have they been executed
-What's the average response time
+* How many decisions still have unresolved issues (in each category of severity)
+* List developers by number of errors
+* List decision by number of missing rules
+* Which decisions have not been tested yet
+* What decisions are deployed
+* How often have they been executed
+* What's the average response time
 .... and lots more... the list is endless
