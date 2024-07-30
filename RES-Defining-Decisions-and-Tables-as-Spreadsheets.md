@@ -28,7 +28,12 @@ In order to generate a complete model BVR needs to know the set of inputs to the
 
 These needs to be in separate tab named "Inputs-Outputs" like this
 
-The first column is the label for the label for the condition being tested or the variable being set.
+The first column is the label for the condition being tested or the variable being set. Make sure you use the word "inputs" and "outputs" at the start of each section
+
+The second column is the data type. You can use other columns for anything you like - they will not be imported (currently)
 
 ![image](https://github.com/user-attachments/assets/c80d1586-58dc-4b07-8dc0-5b869a1a5e91)
 
+Make sure the labels you use on the Inputs-Outputs sheet match exactly the labels you use in your tables.
+
+The validation process will check this for you but you can avoid a lot of error messages by checking this before you import.
