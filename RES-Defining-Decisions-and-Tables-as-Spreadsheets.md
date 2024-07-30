@@ -13,12 +13,22 @@ There are very few restrictions on what you can put in the table.
 #### Sheet Name
 This will be used as the decision table name. It can be anything.
 #### Row 1
-You need to put the word "condition" at the top of the first column where the conditions begin and the word "action" in the first column where the actions are specified. The word "annotations" will designate the end of the actions section
+The word "condition" should be at the top of the first column where the conditions begin and the word "action" should be in the first column where the actions are specified. The word "annotations" will designate the end of the actions section
 #### Row 2 
-This should contains the labels for the conditions being tested in the rules. The labels may be anything including complex expressions
+This should contains the labels for the conditions being tested in the rules. The labels may be anything.
 #### Row 3 onward
 These rows should contain the conditions being tested (for condition columns) and the values to be set (for the actions).
+
+Empty cells are used to indicate that particular condition is not relevant to the rule.
 
 The first blank row will signify the end of the rules.
 
 ### Defining Inputs and Outputs
+In order to generate a complete model BVR needs to know the set of inputs to the decision and the set of outputs from the decision.
+
+These needs to be in separate tab named "Inputs-Outputs" like this
+
+The first column is the label for the label for the condition being tested or the variable being set.
+
+![image](https://github.com/user-attachments/assets/c80d1586-58dc-4b07-8dc0-5b869a1a5e91)
+
