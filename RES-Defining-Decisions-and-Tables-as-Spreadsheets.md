@@ -10,6 +10,8 @@ And will display like this (you can toggle to the horizontal view if you prefer)
 
 ### Formatting Requirements
 There are very few restrictions on what you can put in the table.
+#### Sheet Name
+This will be used as the decision table name. It can be anything.
 #### Row 1
 You need to put the word "condition" at the top of the first column where the conditions begin and the word "action" in the first column where the actions are specified. The word "annotations" will designate the end of the actions section
 #### Row 2 
@@ -18,3 +20,5 @@ This should contains the labels for the conditions being tested in the rules. Th
 These rows should contain the conditions being tested (for condition columns) and the values to be set (for the actions).
 
 The first blank row will signify the end of the rules.
+
+### Defining Inputs and Outputs
