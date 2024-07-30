@@ -1,6 +1,7 @@
 ### Essential Requirements
 Should be able to choose a project or a workspace and the run the Validation engine on every decision in the selected item.
-The batch process should produce a summary of the results in a tabular format similar to the current "SUMMARY" tab except with a column for each decision that was processed.
+The batch process should produce a summary of the results in a tabular format similar to the current "SUMMARY" tab except with a column for each decision that was processed. This data can come directly from the summary section of the validator results json file.
+
 Example
 ![image](https://github.com/user-attachments/assets/9cc36c36-1217-4385-bfdd-c9986d45791b)
 
