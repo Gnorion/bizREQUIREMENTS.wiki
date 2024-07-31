@@ -12,3 +12,6 @@ The results of the validation can then be examined by visiting each decision and
 ### Nice to Have Features
 * If its feasible to hyperlink from the report summary directly to the affected decision that would be even better.
 * And if we could search for all decisions that meet certain criteria and then apply the batch validation to that set that would be cool
+
+
+[[Batch Validation Sample js Code]]
