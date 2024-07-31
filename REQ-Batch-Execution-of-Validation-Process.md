@@ -14,5 +14,5 @@ The results of the validation can then be examined by visiting each decision and
 * And if we could search for all decisions that meet certain criteria and then apply the batch validation to that set that would be cool
 
 
-[[Batch Validation Sample js Code]]
-[[Batch Validation Comparison of Results]]
+* [[Batch Validation Sample js Code]]
+* [[Batch Validation Comparison of Results (Regression Testing)]]
