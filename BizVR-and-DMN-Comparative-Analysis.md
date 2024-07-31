@@ -12,6 +12,7 @@ Moving forward, this analysis has to be broken down into respective functional/ 
 * [Why is BizVR Different?](https://github.com/Gnorion/BizVR/wiki/Why-Is-BizVR-Different)
 * [BizVR Methodology](https://github.com/Gnorion/BizVR/wiki/Methodology-for-Modeling-Decisions)
 * [Self Assembly Workshop](https://github.com/Gnorion/BizVR/wiki/SELF-ASSEMBLY-OF-COMPONENTS)
+* [A DMN BVR Validation Case Study](https://github.com/Gnorion/BizVR/wiki/A-DMN-BVR-Validation-Case-Study)
 ## General
 
 | feature/capacity/functionality   | BVR  | DMN | notes |
