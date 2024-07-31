@@ -10,14 +10,21 @@ You could also add the version number of the validator to the file name so you k
 
 ![image](https://github.com/user-attachments/assets/ae3c90d1-410a-4da6-8b8c-25f682be694d)
 
+## Manual DIFF between json Files
 By using a json DIFF tool you csan see if there are any differences between the versions:
 
 ![image](https://github.com/user-attachments/assets/3d4fb8e4-2962-420f-93f9-c96a48e0b328)
 
+## Individual Comparison of json Results Files
 The comparison of versions of the results file can also be automated using this [[vv-compare.js]]
-or this [[vv-findAndCompare.js]]
+
 ![image](https://github.com/user-attachments/assets/94dda285-7f36-4c50-99a1-146bb5d9e8a5)
 
+## Batch Comparison of json Results Files
+We can compare an entire batch of results file to get a report like this
+![image](https://github.com/user-attachments/assets/31d4b621-42df-437f-bc68-959898dd239e)
+
+using this [[vv-findAndCompare.js]]
 
 additional info from teams chat
 MORE ON BATCH VALIDATION OF MULTIPLE DECISIONS
