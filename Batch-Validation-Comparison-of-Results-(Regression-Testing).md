@@ -13,3 +13,5 @@ You could also add the version number of the validator to the file name so you k
 By using a json DIFF tool you csan see if there are any differences between the versions:
 
 ![image](https://github.com/user-attachments/assets/3d4fb8e4-2962-420f-93f9-c96a48e0b328)
+
+The comparison of versions of the results file can also be automated using this [[vv-compare.js]]
