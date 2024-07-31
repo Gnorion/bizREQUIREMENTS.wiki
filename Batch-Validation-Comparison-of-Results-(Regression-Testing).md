@@ -15,7 +15,7 @@ By using a json DIFF tool you csan see if there are any differences between the 
 ![image](https://github.com/user-attachments/assets/3d4fb8e4-2962-420f-93f9-c96a48e0b328)
 
 The comparison of versions of the results file can also be automated using this [[vv-compare.js]]
-
+or this [[vv-findAndCompare.js]]
 ![image](https://github.com/user-attachments/assets/94dda285-7f36-4c50-99a1-146bb5d9e8a5)
 
 
