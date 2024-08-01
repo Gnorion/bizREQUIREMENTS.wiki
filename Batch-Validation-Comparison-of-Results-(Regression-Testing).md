@@ -21,10 +21,10 @@ The comparison of versions of the results file can also be automated using this 
 ![image](https://github.com/user-attachments/assets/94dda285-7f36-4c50-99a1-146bb5d9e8a5)
 
 ## Batch Comparison of json Results Files
-We can compare an entire batch of results file to get a report like this
+We can compare an entire batch of results file using this [[vv-findAndCompare.js]] to get a report like this
 ![image](https://github.com/user-attachments/assets/31d4b621-42df-437f-bc68-959898dd239e)
 
-using this [[vv-findAndCompare.js]]
+
 
 additional info from teams chat
 MORE ON BATCH VALIDATION OF MULTIPLE DECISIONS
