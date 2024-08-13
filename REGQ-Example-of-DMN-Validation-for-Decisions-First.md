@@ -12,4 +12,5 @@ Since the DMN model does not appears to specify the data type they can all be st
 
 4. We will also need to deploy the latest version of VV (which I am working on)
 
+5. Once these changes are made, we will automatically get test cases for DMN
 
