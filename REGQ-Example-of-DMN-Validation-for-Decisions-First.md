@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/d88c7eba-a20c-4526-9694-da8272484004)
 
-They needs to be in the json export file in the inputs array, the same way we already do for a BVR model.
+They need to be in the json export file in the inputs array, the same way we already do for a BVR model.
 Since the DMN model does not appears to specify the data type they can all be string (same as BVR)
 
 2. The report tabs in BizVR need to be updated so we can see all of the report sections
