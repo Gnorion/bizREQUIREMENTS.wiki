@@ -8,8 +8,8 @@ Since the DMN model does not appears to specify the data type they can all be st
 
 2. The report tabs in BizVR need to be updated so we can see all of the report sections
 
-3. Currently we can only validate DMN with the entire model. We also need to be able to validate a single DMN table (the same way we do for a BVR model).
+3. We also need to be able to validate a single DMN table (the same way we do for a BVR model). Currently we can only validate DMN with the entire model.
 
-
+4. We will also need to deploy the latest version of VV (which I am working on)
 
 
