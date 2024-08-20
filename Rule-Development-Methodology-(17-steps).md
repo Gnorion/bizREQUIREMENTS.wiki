@@ -1,12 +1,12 @@
 # Rule Development Methodology
 
 ## Rule Development Methodology	
-1.	Identify the decision being made.	
-2.	Identify the factors that affect the decision.	
-3.	List in English the rule statements that make the decision	
-4.	Identify the business objects, attributes and data types of these factors.	
+1.	Identify the decision being made. This will be the outputs from the decision.	
+2.	Identify the factors that affect the decision.	These will be the inputs to the decision.
+3.	Identify the business objects, attributes and data types of these factors.
+4.	List in English the rule statements that lead from the inputs to the outputs		
 5.	Develop a vocabulary that defines the business objects, factors, attributes and types	
-6.	Define the relationships between the various business objects	
+6.	Define the relationships between the various business objects (one to one, one to many etc)	
 7.	Identify the structure of steps involved in making the decision	
 8.	Group the rules into rule groups.	
 9.	Enter all of the English rule statements that apply to each rule group.	
