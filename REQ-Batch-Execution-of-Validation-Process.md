@@ -16,3 +16,4 @@ The results of the validation can then be examined by visiting each decision and
 
 * [[Batch Validation Sample js Code]]
 * [[Batch Validation Comparison of Results (Regression Testing)]]
+^ [[vv findAndCompare.js]]
