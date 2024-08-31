@@ -5,9 +5,11 @@ The are all mappings from a collection of inputs to a collection of outputs.
 Some map from many inputs to many outputs (rules, tables, decisions)
 Some map from many inputs to a single output (expressions and functions)
 
-![image](https://github.com/user-attachments/assets/07bd895a-9b92-41b0-969e-fbba7a1f3868)
+In this diagram the "mapping" might be an entire decision containing many different kinds of objects (tables, expressions, functions)
 
-Looking inside the decision we might see this detail (generic diagram):
+![image](https://github.com/user-attachments/assets/752868a4-0c1c-47a3-b83a-084156f69a35)
+
+Looking inside the mapping we might see this detail (generic diagram):
 
 ![image](https://github.com/user-attachments/assets/0aafd5aa-b460-44c8-bf3d-45f4f12275d0)
 
