@@ -1,6 +1,7 @@
 # TABLES, EXPRESSIONS AND FUNCTIONS - DETERMINING DEPENDENCIES
 
 ## Tables: 
+Always modify state
 
 May have explicit or implicit inputs and outputs. 
 
@@ -13,6 +14,7 @@ Dependencies can be determined by matching explicit input and output variable na
 We currently don't have a way to determine dependencies using any implicit variable names
 
 ## Expressions: 
+Always modify state - they read and write it
 
 Do not have explicit input variable names
 
@@ -27,6 +29,7 @@ Has exactly one explicit output variable name
 Dependencies can be determined by matching input and output names
 
 ## Functions: 
+Should not modify state
 
 Inputs are always values, never variable names
 
