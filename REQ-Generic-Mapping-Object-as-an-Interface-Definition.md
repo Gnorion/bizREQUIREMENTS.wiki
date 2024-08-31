@@ -11,10 +11,16 @@ Looking inside the decision we might see this detail (generic diagram):
 
 ![image](https://github.com/user-attachments/assets/0aafd5aa-b460-44c8-bf3d-45f4f12275d0)
 
-Which would look like this in BVR when everything is modeled as a table
+Which would look like this in BVR when everything is modeled as a table. 
+Currently we have to artificially enter the matching variable names or function names in order to make the diagram connect properly. This might be easier if each different kind of object is modeled differently.
 
 ![image](https://github.com/user-attachments/assets/89c08ed9-ad04-4bf4-bdc8-c4a6c3f502cb)
 
+
+
+
+
+## Appendix Code to generate the graph
 ```
 strict digraph U {rankdir="LR";size="30,30";
 node [fontname = "Bitstream Vera Sans" fontsize = 12 shape = "record" ]; 
