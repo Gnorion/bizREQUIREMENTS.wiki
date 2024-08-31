@@ -1,7 +1,7 @@
 # TABLES, EXPRESSIONS AND FUNCTIONS - DETERMINING DEPENDENCIES
 
 ## Tables: 
-Always modify state
+Always modify state (unless we decide to implement a pure functional table)
 
 May have explicit or implicit inputs and outputs. 
 
