@@ -1,4 +1,4 @@
-Rules, Tables, Decisions, Functions, Expressions (and even programs, excel sheets, sql queries) are all very different kinds of object but they have one thing in common:
+Rules, Tables, Decisions, Functions, Expressions (and even programs, excel sheets, sql queries, AI conversations) are all very different kinds of object but they have one thing in common:
 
 The are all mappings from a collection of inputs to a collection of outputs. 
 
