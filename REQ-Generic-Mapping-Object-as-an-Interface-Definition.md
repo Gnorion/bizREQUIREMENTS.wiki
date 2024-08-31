@@ -7,7 +7,9 @@ Some map from many inputs to a single output (expressions and functions)
 
 In this diagram the "mapping" might be an entire decision containing many different kinds of objects (tables, expressions, functions)
 
-![image](https://github.com/user-attachments/assets/752868a4-0c1c-47a3-b83a-084156f69a35)
+The inputs (A...G) might be plain data or they might be the output from some other mappings. Basically anytime an output from a mapping matches an input to another mapping you can connect them (lego-style) and assemble a mode complex mapping. And this concept works at any scale. From a single rule to a complex system as long as every kind of object conforms to the **inputs->mapping->outputs** structure.
+
+![image](https://github.com/user-attachments/assets/85416c82-104e-46b6-8b85-459fa40aa785)
 
 Looking inside the mapping we might see this detail (generic diagram):
 
