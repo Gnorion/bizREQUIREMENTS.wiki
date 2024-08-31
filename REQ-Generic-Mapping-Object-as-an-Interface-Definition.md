@@ -10,6 +10,11 @@ Some map from many inputs to a single output (expressions and functions)
 Looking inside the decision we might see this detail:
 
 ![image](https://github.com/user-attachments/assets/0aafd5aa-b460-44c8-bf3d-45f4f12275d0)
+
+Which would look like this in BVR when everything is modeled as a table
+
+![image](https://github.com/user-attachments/assets/89c08ed9-ad04-4bf4-bdc8-c4a6c3f502cb)
+
 ```
 strict digraph U {rankdir="LR";size="30,30";
 node [fontname = "Bitstream Vera Sans" fontsize = 12 shape = "record" ]; 
