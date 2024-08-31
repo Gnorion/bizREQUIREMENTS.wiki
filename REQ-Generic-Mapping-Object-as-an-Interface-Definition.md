@@ -1,0 +1,55 @@
+Rules, Tables, Decisions, Functions, Expressions (and even programs, excel sheets, sql queries) are all very different kinds of object but they have one thing in common:
+
+The are all mappings from a collection of inputs to a collection of outputs. 
+
+Some map from many inputs to many outputs (rules, tables, decisions)
+Some map from many inputs to a single output (expressions and functions)
+
+![image](https://github.com/user-attachments/assets/07bd895a-9b92-41b0-969e-fbba7a1f3868)
+
+Looking inside the decision we might see this detail:
+
+![image](https://github.com/user-attachments/assets/0aafd5aa-b460-44c8-bf3d-45f4f12275d0)
+```
+strict digraph U {rankdir="LR";size="30,30";
+node [fontname = "Bitstream Vera Sans" fontsize = 12 shape = "record" ]; 
+ edge [fontname = "Bitstream Vera Sans" fontsize = 12 ]; 
+
+"T1" [shape=box,label="Table 1" color=black];
+"T2" [shape=box,label="Table 2" color=black];
+"T3" [shape=box,label="Table 3" color=black];
+
+"E1" [shape=box,label="Expression 1" color=red];
+"E2" [shape=box,label="Expression 2" color=red];
+
+"F1" [shape=box,label="Function 1" color=green];
+"F2" [shape=box,label="Function 2" color=green];
+
+"A" [color=blue,shape=oval];
+"B" [color=blue,shape=oval];
+"C" [color=blue,shape=oval];
+"D" [color=blue,shape=oval];
+"E" [color=blue,shape=oval];
+"F" [color=blue,shape=oval];
+"G" [color=blue,shape=oval];
+"output1" [color=blue,shape=oval];
+"output2" [color=blue,shape=oval];
+
+A->E1
+B->E1
+E1->F2
+E2->F1
+C->F2
+D->F2
+F2->T1
+E->T1
+F->T2
+T1->T3
+T2->T3
+F1->T3
+T3->output1
+T1->output2
+G->E2
+A->E2
+}
+```
