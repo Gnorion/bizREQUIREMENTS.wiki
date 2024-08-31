@@ -7,7 +7,7 @@ Some map from many inputs to a single output (expressions and functions)
 
 ![image](https://github.com/user-attachments/assets/07bd895a-9b92-41b0-969e-fbba7a1f3868)
 
-Looking inside the decision we might see this detail:
+Looking inside the decision we might see this detail (generic diagram):
 
 ![image](https://github.com/user-attachments/assets/0aafd5aa-b460-44c8-bf3d-45f4f12275d0)
 
