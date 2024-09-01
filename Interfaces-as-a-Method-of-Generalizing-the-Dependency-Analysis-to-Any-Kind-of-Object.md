@@ -1,0 +1,1 @@
+see https://github.com/Gnorion/REQUIREMENTS/wiki/REQ-Generic-Mapping-Object-as-an-Interface-Definition for an introduction to the problem
