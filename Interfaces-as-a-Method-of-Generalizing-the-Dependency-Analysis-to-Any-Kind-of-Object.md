@@ -25,4 +25,8 @@ In order to determine dependencies between any kinds of object we only need two 
 So whenever someone creates a new kind of object (for example a constraint solving component) they can create that object any way they want as long as they provide a means to see the inputs and the outputs
 
 Simple Example
+
 ![image](https://github.com/user-attachments/assets/32d2ea3a-fcd2-4275-ad46-0a2e820fb9db)
+
+![image](https://github.com/user-attachments/assets/7f140ae6-96f3-45f2-a5d4-83ceed0a1b7b)
+
