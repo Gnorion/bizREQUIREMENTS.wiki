@@ -1,7 +1,7 @@
 ## The Problem
 Expression boxes have a completely different structure from tables.
 Tables have rules, conditions, actions and condition parts and can have multiple inputs and outputs. 
-Expressions are much simpler. They only have a single output variable and a single text expression. Their inputs (in DMN) are not explicit, but we can derive them using the parser.
+Expressions are much simpler. They only have a single output variable and a single text expression. Expressions can have inputs but they are not explicit in DMN. BizVR can derive them using the parser and make them explicit in the BVR view (a big advantage)
 
 So it's probably not going to work to try to force expressions into a table structure (which is what we are currently doing). 
 
@@ -9,8 +9,6 @@ We should handle this by creating a new kind of object specifically to model exp
 
 ![image](https://github.com/user-attachments/assets/055cccc8-cdc7-4320-937e-63ee89a863c2)
 ![image](https://github.com/user-attachments/assets/21279490-d5c1-4cce-a3f6-e902ecea110d)
-
-
 
 ## Solution: Model expressions as a different kind of object
 This is what DMN does and it makes sense for us to do the same.
