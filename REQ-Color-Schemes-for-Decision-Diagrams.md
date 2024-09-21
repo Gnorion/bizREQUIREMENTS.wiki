@@ -29,5 +29,6 @@ This might also provide a way to show additional dependency information on top o
  
 Similarly you could select a table and show all the other tables that in some way depend on it - so you could do some impact analysis if you plan on changing that component (FC style)
 
+When multiple rule authors are working on different parts of the same model you cold indicate areas of responsibility
 
 ![image](https://github.com/user-attachments/assets/0d74fefd-4b96-4c15-ae82-fe64d9980136)
