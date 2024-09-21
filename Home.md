@@ -1,5 +1,6 @@
 Welcome to the REQUIREMENTS wiki!
 
+* [[REQ Color Schemes for Decision Diagrams]]
 * [[Rule Development Methodology (17 steps)]]
 * [[REQ Automated Analysis of Execution History]]
 * [REQ Auto creation of Client Applications for Rules](https://github.com/Gnorion/REQUIREMENTS/wiki/REQ--Auto-creation-of-Client-Applications--for-Rules)
