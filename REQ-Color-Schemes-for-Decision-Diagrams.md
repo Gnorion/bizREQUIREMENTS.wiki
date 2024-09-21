@@ -8,7 +8,9 @@ In a complex DRD like this, being able to control the manual layout helps a lot.
 ![image](https://github.com/user-attachments/assets/b9b1618a-9806-4b47-a46c-b1002d0528d6)
 
 But we can probably improve it even more by allowing the user to color it to distinguish certain elements
+
 For example we might need to distinguish the following
+
 1 decision tables that contain the business rules 
 ![image](https://github.com/user-attachments/assets/d4f3c13f-8231-403a-89de-6f4ca4eda8bb)
 
