@@ -16,7 +16,6 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Automatic Generation of Decision tables]]
 * [[REQ Automatic Rule Discovery]]
 * [[REQ BizVR Feature Gap Analysis]]
-
 * [[REQ BizVR Decision Tables v1 202110191133.pdf]]
 * [[REQ BizVR Decision Tables v1.docx]]
 * [[REQ Control of Rule Execution]]
@@ -27,7 +26,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Decision Table Cell Behavior.docx]]
 * [[REQ Decision Table Layout and Function for BizVR.docx]]
 * [[REQ Decision Table Standard Examples.docx]]
-* [[REQ Decision Verification]]
+* [[REQ Decision Verification]]* [[REQ Decision Versioning and Effective Dating]]
 * [[REQ Decision Views]]
 * [[REQ Demo Stages]]
 * [[REQ Functional Approach to DTs]]
