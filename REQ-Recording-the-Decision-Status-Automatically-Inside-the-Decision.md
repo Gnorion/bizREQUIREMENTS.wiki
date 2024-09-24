@@ -25,3 +25,7 @@ When you execute the decision and specify the status table you'd get back someth
 "errors": 1, "warnings": 11, "info": 0, "actual rules": 5, "missing rules": 5, 
 "test cases": 0, "unused inputs": 2, "unused outputs": 0, "gaps": 2, "redundant rules": 0 } }
 ```
+
+Might also be convenient to add that information as an annotation like this so its immediately visible:
+
+![image](https://github.com/user-attachments/assets/6a853841-3216-4af4-ae15-f06c1b1cba19)
