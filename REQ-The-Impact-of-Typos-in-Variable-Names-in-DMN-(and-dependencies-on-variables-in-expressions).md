@@ -37,10 +37,14 @@ The added variables don't actually need to be tested against anything:
 
 ![image](https://github.com/user-attachments/assets/97a26de5-d72a-443d-bf19-3e1f7fa4b981)
 
+Representing it like this sort of makes sense since in reality amountA and amountb really are the inputs to the decision table. 
+
+**mean(amountA,amountb)** is just a transient calculation
+
 Although if there are some valid ranges for those variables then they could be added:
 
 ![image](https://github.com/user-attachments/assets/232359c3-16cf-43c7-b084-55b724db476c)
-
+That also gives the option of taking action if either value is null to assign some default value.
 Doing this would then enable the test case generator to have some idea of what values to use as test cases. Without that data it has no idea what values of the variables are possible.
 has context menu
 
