@@ -4,8 +4,8 @@ I've been doing this manually but its a lot of work. Is there a way we could do 
 
 Basically what I am doing when I run the validator is to copy the summary into an expression box on the DRD so that you can:
 
-  quickly see the current status from the last time VV was run (you'd also see this summary if you export the model to a DMN file for use with Camunda or other
- invoke the decision to get a summary of its status
+  * quickly see the current status from the last time VV was run (you'd also see this summary if you export the model to a DMN file for use with Camunda or other tools
+*  invoke the decision to get a summary of its status
 
 Essentially you just add a box like this
 
