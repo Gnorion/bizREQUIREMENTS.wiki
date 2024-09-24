@@ -11,7 +11,7 @@ Essentially you just add a box like this
 
 ![image](https://github.com/user-attachments/assets/e4ee46d9-fe3d-4196-a7dc-a3701b15af00)
 
-that contains something like this
+that contains something like this (which comes directly from the Validator summary)
 
 ![image](https://github.com/user-attachments/assets/ae16dfc3-31a3-44d0-b015-4da9ab3a38e0)
 
@@ -20,5 +20,8 @@ When you execute the decision and specify the status table you'd get back someth
 
 ```
 2024-09-24T23:07:22.177Z evaluating literal expression status eMAT06
-2024-09-24T23:07:22.185Z { "status": { "syntax": "ok", "validation": "ok", "execution": "?", "date": "2024/09/24 22:56", "executable": "no", "complete": "no", "consistent": "no", "errors": 1, "warnings": 11, "info": 0, "actual rules": 5, "missing rules": 5, "test cases": 0, "unused inputs": 2, "unused outputs": 0, "gaps": 2, "redundant rules": 0 } }
+2024-09-24T23:07:22.185Z { "status": { "syntax": "ok", "validation": "ok", "execution": "?", 
+"date": "2024/09/24 22:56", "executable": "no", "complete": "no", "consistent": "no", 
+"errors": 1, "warnings": 11, "info": 0, "actual rules": 5, "missing rules": 5, 
+"test cases": 0, "unused inputs": 2, "unused outputs": 0, "gaps": 2, "redundant rules": 0 } }
 ```
