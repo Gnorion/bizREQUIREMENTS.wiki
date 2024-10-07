@@ -12,6 +12,9 @@ For example this is all that's needed:
 
 ![image](https://github.com/user-attachments/assets/228c3fc4-dca1-4378-8f6b-913c0497b7c1)
 
+And for the Hotel Benefits model:
+
+![image](https://github.com/user-attachments/assets/54449594-71ab-4473-81d0-d90f74197476)
 
 
 ![image](https://github.com/user-attachments/assets/1141ec6d-ecd5-4227-85d1-688a933a06ad)
