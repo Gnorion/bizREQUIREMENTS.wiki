@@ -32,7 +32,7 @@ To do this the export json file just needs to have multiple decisions in the dec
 
 We might need to flag the primary decision (eg MAIN = true) so VV knows which are subdecisions
 
-We’ll need to. Give some thought on how to handle test cases. If you include all of the subdecsions the number could be huge.
+We’ll need to give some thought on how to handle test cases. If you include all of the subdecsions the number could be huge.
 I think VV can just work with the various values that are output from the subdecision rather than every possible combination of inputs.
 Again we make an assumption that the subdecision has already been validated and tested.
 
