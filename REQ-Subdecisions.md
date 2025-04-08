@@ -13,7 +13,7 @@ When looking at D0 you would not see the rules contained in D1, D2, D3.
 
 If you want see the actual rules for D1, say, you would just click on its box and the view would switch to that decision.
 
-When looking at a decision that has been included in (one or more) other decisions we’d need a way to see the including decisions since a change to a sub decision will affect all decision that include it.
+When looking at a decision that has been included in (one or more) other decisions we’d also need a way to see the including decisions since a change to a sub decision will affect all decision that include it.
 
 This provides a way to reuse decisions.
 
