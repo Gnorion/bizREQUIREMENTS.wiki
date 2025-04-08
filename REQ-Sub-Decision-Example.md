@@ -21,3 +21,10 @@ For example:
 which has this decision table detail
 
 ![image](https://github.com/user-attachments/assets/4c3eca12-7ee6-4dd4-a9c0-1125ad1e6751)
+
+
+NOTE: until BVR is updated to handle sub decisions, when you click on D1 or D2 you will be see a placeholder table like this which summarizes the sub decision inputs and outputs:
+
+![image](https://github.com/user-attachments/assets/9e15e237-a004-4b3f-a2b7-aa2062121de2)
+
+
