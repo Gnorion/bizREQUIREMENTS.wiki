@@ -18,5 +18,6 @@ For example:
 
 ![image](https://github.com/user-attachments/assets/930c1422-cbaa-43a7-ba0a-a85de5d2adb9)
 
+which has this decision table detail
 
-
+![image](https://github.com/user-attachments/assets/4c3eca12-7ee6-4dd4-a9c0-1125ad1e6751)
