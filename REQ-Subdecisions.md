@@ -1,6 +1,6 @@
 # Subdecisons
 
-Suppose you have some existing decisions named D1,D2 and D3. 
+Suppose you have some existing decisions named D1, D2 and D3. 
 These will exist separately in the BVR environment and can be validated and tested separately.
 
 Suppose you now wish to create a new decision named D0 that contains all of the decision tables in D1, D2 and D3.
