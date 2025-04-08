@@ -28,7 +28,7 @@ Validator will automatically flag any variables that are unreferenced.
 
 When running the validation check we will need the option to either include or exclude any or all of the subdecisions. Initially we make the assumption that the developer of D1, D2 and D3 has already done validation and testing. But eventually in the final stages of validation it will be necessary to include all the tables so validator can detect any conflicts between the decisions.
 
-To do this the export json file just needs to have multiple decisions in the decisions array. The logic already exists to check across decision.
+To do this the export json file just needs to have multiple decisions in the decisions array. The logic already exists to check across decisions.
 
 We might need to flag the primary decision (eg MAIN = true) so VV knows which are subdecisions
 
