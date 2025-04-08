@@ -43,6 +43,7 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Scheduled Batch Execution of Decisions.docx]]
 * [[REQ Standard Design Pattern Templates.docx]]
 * [[REQ Subdecisions]]
+* [[REQ Sub Decision Example]]
 * [[REQ Synchronous Decision Table Cell.docx]]
 * [[REQ Validation.docx]]
 * [[REQ Visual Decision Execution]]
