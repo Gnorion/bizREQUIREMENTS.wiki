@@ -27,4 +27,9 @@ NOTE: until BVR is updated to handle sub decisions, when you click on D1 or D2 y
 
 ![image](https://github.com/user-attachments/assets/9e15e237-a004-4b3f-a2b7-aa2062121de2)
 
+NOTE: since the main decision needs its own inputs AND all of the inputs to the subdecisions, the input box needs to look something like this:
+
+![image](https://github.com/user-attachments/assets/a142b0a8-6536-4062-ad5e-478e690a5bbc)
+
+Because M1 depends on D1 and D1 it requires ALL of the aggregated inputs.
 
