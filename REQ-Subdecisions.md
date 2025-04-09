@@ -9,6 +9,12 @@ if you simply copy all of the tables from D1,D2 and D3 into D0 then you just end
 
 What we need to be able to do is to include D1, D2 and D3 by reference so that no matter how many tables each of those decisions actually contains we only see three new boxes in D0 that indicate the included decisions.
 
+In order to add these subdecisions we will need a new menu item (eg "add Decision") that allows the user to select the decision to be added
+
+![image](https://github.com/user-attachments/assets/09dd0e4f-97c5-4b3e-8492-6d727ae82d98)
+
+The decision to be added must already exist.
+
 When looking at D0 you would not see the rules contained in D1, D2, D3.
 
 If you want see the actual rules for D1, say, you would just click on its box and the view would switch to that decision.
@@ -38,3 +44,13 @@ Again we make an assumption that the subdecision has already been validated and 
 
 
 I’ll add some actual examples here   [[REQ Sub Decision Example]]
+
+# For discussion
+when you download a decision that includes subdecisions, should they be included in the json export file? They probably need to be.
+
+If they are not included and you import the model to a different user workspace you will not have all the rules.
+
+If you want to validate a downloaded model that contains subdecisions, you will need all of them in order to correctly validate the model.
+
+What happens when you import a model that contains subdecisions? if the references are to existing decisions then we need to be careful not to overwrite them (unless the user wants).
+What if the subdecisions are in a different project, or different workspace?
