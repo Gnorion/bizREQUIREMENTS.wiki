@@ -9,15 +9,19 @@ if you simply copy all of the tables from D1,D2 and D3 into D0 then you just end
 
 What we need to be able to do is to include D1, D2 and D3 by reference so that no matter how many tables each of those decisions actually contains we only see three new boxes in D0 that indicate the included decisions.
 
-In order to add these subdecisions we will need a new menu item (eg "add Decision") that allows the user to navigate to and select the decision to be added
-
-![image](https://github.com/user-attachments/assets/d1125615-f1f7-4f3e-9a84-4acef1a12dc6)
-
-The decision to be added must already exist.
-
 When looking at D0 you would not see the rules contained in D1, D2, D3.
 
 If you want see the actual rules for D1, say, you would just click on its box and the view would switch to that decision.
+
+
+In order to add these subdecisions we will need a new menu item (eg "add Decision") that allows the user to navigate to and select the decision to be added
+
+![image](https://github.com/user-attachments/assets/ed3ecf53-dea4-40f5-b957-82c5612a90a4)
+
+NOTE: "add Decision Table" can be shortened to "Add Table"
+
+The decision to be added must already exist.
+When "download" is selected and the decision includes subdecisions we might ask the user if the subdecisions should be included in the download (or just the references to the subdecisions)
 
 When looking at a decision that has been included in (one or more) other decisions we’d also need a way to see the including decisions since a change to a sub decision will affect all decision that include it.
 
