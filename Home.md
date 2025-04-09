@@ -1,7 +1,8 @@
 Welcome to the REQUIREMENTS wiki!
 
-* [[REQ Sub Decision Example]]
-* [[REQ Synchronous Decision Table Cell.docx]]
+* [[REQ Subdecisions]] in progress
+* [[REQ Sub Decision Example]] in progress
+
 
 * [[REQ Color Schemes for Decision Diagrams]]
 * [[Rule Development Methodology (17 steps)]]
@@ -45,8 +46,8 @@ Welcome to the REQUIREMENTS wiki!
 * [[REQ Rule Versioning.docx]]
 * [[REQ Scheduled Batch Execution of Decisions.docx]]
 * [[REQ Standard Design Pattern Templates.docx]]
-* [[REQ Subdecisions]]
 
+* [[REQ Synchronous Decision Table Cell.docx]]
 * [[REQ Validation.docx]]
 * [[REQ Visual Decision Execution]]
 * [[REQs.txt
