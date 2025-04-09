@@ -9,9 +9,9 @@ if you simply copy all of the tables from D1,D2 and D3 into D0 then you just end
 
 What we need to be able to do is to include D1, D2 and D3 by reference so that no matter how many tables each of those decisions actually contains we only see three new boxes in D0 that indicate the included decisions.
 
-In order to add these subdecisions we will need a new menu item (eg "add Decision") that allows the user to select the decision to be added
+In order to add these subdecisions we will need a new menu item (eg "add Decision") that allows the user to navigate to and select the decision to be added
 
-![image](https://github.com/user-attachments/assets/09dd0e4f-97c5-4b3e-8492-6d727ae82d98)
+![image](https://github.com/user-attachments/assets/d1125615-f1f7-4f3e-9a84-4acef1a12dc6)
 
 The decision to be added must already exist.
 
