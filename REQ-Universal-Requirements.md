@@ -81,7 +81,4 @@ Here are the **key characteristics** we tend to see (or expect) in such language
 
 ---
 
-If you combine these, the “ideal” next-gen language would feel like **Python’s readability**, **Rust’s safety**, **Go’s simplicity**, **Kotlin’s conciseness**, and **JavaScript’s ubiquity** — but without their baggage.
-
-If you want, I can sketch **a conceptual blueprint** for such a language — including syntax examples and key design principles — so it’s easier to visualize how all these characteristics work together.
-Would you like me to do that?
+See [Different Types of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
